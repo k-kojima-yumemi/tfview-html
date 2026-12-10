@@ -41,7 +41,7 @@
     "access": "public"
   },
   "volta": {
-    "node": "24.23.0"
+    "node": "24.24.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.3",
